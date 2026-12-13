@@ -50,7 +50,7 @@ pipeline
         {
           if (env.BRANCH_NAME == 'beta')
           {
-            sh 'steamcmd +force_install_dir \$HOME/scpsl +login anonymous +app_update 996560 -beta experimental validate +quit'
+            sh 'steamcmd +force_install_dir \$HOME/scpsl +login anonymous +app_update 996560 -beta public-beta validate +quit'
           }
           else
           {
