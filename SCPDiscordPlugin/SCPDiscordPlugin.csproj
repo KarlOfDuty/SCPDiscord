@@ -45,11 +45,20 @@
         <Reference Include="CommandSystem.Core">
           <HintPath>../.scpsl_libs/CommandSystem.Core.dll</HintPath>
         </Reference>
+        <Reference Include="DigitalDust">
+          <HintPath>../.scpsl_libs/DigitalDust.dll</HintPath>
+        </Reference>
         <Reference Include="LabApi">
           <HintPath>../.scpsl_libs/LabApi.dll</HintPath>
         </Reference>
+        <Reference Include="LiteNetLib4Mirror">
+            <HintPath>../.scpsl_libs/LiteNetLib4Mirror.dll</HintPath>
+        </Reference>
         <Reference Include="Mirror">
           <HintPath>../.scpsl_libs/Mirror.dll</HintPath>
+        </Reference>
+        <Reference Include="Northwood.SCPSL">
+            <HintPath>../.scpsl_libs/Northwood.SCPSL.dll</HintPath>
         </Reference>
         <Reference Include="System.Net.Http">
           <HintPath>../.scpsl_libs/System.Net.Http.dll</HintPath>
